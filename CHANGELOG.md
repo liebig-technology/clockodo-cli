@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.14](https://github.com/liebig-technology/clockodo-cli/compare/v0.3.13...v0.3.14) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** patch vite RCE and transitive advisories and update dependencies ([#34](https://github.com/liebig-technology/clockodo-cli/issues/34)) ([7e097b2](https://github.com/liebig-technology/clockodo-cli/commit/7e097b2a2e7a54b90ba2a67b96ae560fca53831d))
+
 ## [0.3.13](https://github.com/liebig-technology/clockodo-cli/compare/v0.3.12...v0.3.13) (2026-10-27)
 
 
